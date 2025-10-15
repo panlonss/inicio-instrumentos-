@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quiénes somos? - Electronica 2007</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+        }
+        
+        nav a:hover {
+            background-color: #34495e;
+            border-radius: 4px;
+        }
+        
+        .quienes-somos {
+            padding: 3rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .quienes-somos h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+            font-size: 2.5rem;
+        }
+        
+        .contenido-principal {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+            margin-bottom: 3rem;
+        }
+        
+        .imagen-tienda {
+            width: 100%;
+            height: 400px;
+            background-color: #ecf0f1;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+        }
+        
+        .imagen-tienda img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        .texto-contenido {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .texto-contenido h3 {
+            color: #2c3e50;
+            margin: 1.5rem 0 1rem 0;
+            font-size: 1.5rem;
+        }
+        
+        .texto-contenido h3:first-child {
+            margin-top: 0;
+        }
+        
+        .texto-contenido p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .valores {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .valor {
+            background-color: #3498db;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .valor h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .redes-sociales {
+            margin-bottom: 1rem;
+        }
+        
+        .redes-sociales a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .redes-sociales a:hover {
+            color: #3498db;
+        }
+        
+        .contenedor {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="contenedor">
+            <h1>Electronica 2007</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="quienes-somos">
+            <div class="contenedor">
+                <h2>¿Quiénes Somos?</h2>
+                
+                <div class="contenido-principal">
+                    <div class="imagen-tienda">
+                        <img src="https://i.pinimg.com/1200x/2a/de/9c/2ade9cbd4cd817824d3d1ed94771912c.jpg" alt="Nuestra tienda"> 
+                    </div>
+                    <div class="texto-contenido">
+                        <h3>Nuestra Historia</h3>
+                        <p> <strong>Electronica 2007</strong> nació como un proyecto creado por un grupo de estudiantes apasionados por la música y la tecnología. Nuestra idea surgió del deseo de combinar ambos mundos en un espacio donde las personas pudieran conocer más sobre instrumentos musicales y compartir ese gusto por crear sonidos únicos.</p>
+                        
+                        <p>Desde nuestros primeros bocetos, quisimos que este proyecto fuera más que una simple página: un lugar donde se pueda aprender, descubrir y conectar con otros que también sienten la música como parte de su vida.</p>
+                        
+                        <p>Cada parte del sitio refleja el esfuerzo, la dedicación y el entusiasmo de un grupo que, aunque aún está aprendiendo, cree firmemente en el poder de la música para inspirar y unir a las personas.</p>
+                        
+                        <h3>Nuestros Valores</h3>
+                        <div class="valores">
+                            <div class="valor">
+                                <h4>Calidad</h4>
+                                <p>Trabajamos solo con las mejores marcas y productos certificados</p>
+                            </div>
+                            <div class="valor">
+                                <h4>Asesoramiento</h4>
+                                <p>Te ayudamos a encontrar el instrumento perfecto para tus necesidades</p>
+                            </div>
+                            <div class="valor">
+                                <h4>Pasión</h4>
+                                <p>Amamos la música tanto como tú y eso se refleja en nuestro trabajo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <div class="redes-sociales">
+                <a href="https://instagram.com/electronica2007" target="_blank">Instagram</a>
+                <a href="https://facebook.com/electronica2007" target="_blank">Facebook</a>
+            </div>
+            <p>&copy; 2025 Electronica 2007. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
